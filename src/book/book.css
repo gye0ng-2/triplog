@@ -264,3 +264,10 @@ legend { font-size: .85em; font-weight: 600; margin-bottom: .3em; }
   .chat { gap: .5rem; }
   .chat-squirrel .squirrel { width: 48px !important; height: 48px !important; }
 }
+
+/* ── 도시 인증 ── */
+.city-card { display: flex; align-items: center; gap: .6em; padding: .7em .8em; background: #fff; border: 3px solid var(--ink); box-shadow: 3px 3px 0 #4b344226; }
+.city-card > span:not(.got) { flex: 1; display: flex; flex-direction: column; }
+.city-card small { font-size: .75em; color: var(--muted); }
+.city-card strong { font-size: 1.15em; }
+.city-card.done { background: #eef6e8; }

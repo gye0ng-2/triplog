@@ -21,7 +21,7 @@ export default function Plan({ store, go }: ChapterProps) {
   const places = trip?.days[Math.min(day, trip.days.length - 1)] ?? [];
 
   return <>
-    <Page side="left" kicker="CHAPTER 01 · PLAN" title="어디로 떠나볼까요?">
+    <Page side="left" kicker="CHAPTER 01 · PLAN" title="Where">
       <form className="form" onSubmit={submit}>
         <label>여행지<input required maxLength={40} value={request.destination} placeholder="예: 제주, 부산, 강릉" onChange={e => set({ destination: e.target.value })}/></label>
         <div className="row">

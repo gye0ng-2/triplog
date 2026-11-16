@@ -6,7 +6,7 @@ const SLOTS = 9;
 
 export default function Passport({ store, go }: ChapterProps) {
   const { name, setName, stamps } = store;
-  const cities = new Set(stamps.map(s => s.destination)).size;
+  const provinces = new Set(stamps.map(s => s.province)).size;
   const empty = Math.max(0, SLOTS - stamps.length);
 
   return <>
@@ -19,17 +19,17 @@ export default function Passport({ store, go }: ChapterProps) {
       </div>
       <label className="form">여권에 적을 이름<input value={name} maxLength={20} onChange={e => setName(e.target.value)}/></label>
       <dl className="stats">
-        <div><dt>모은 스탬프</dt><dd>{stamps.length}</dd></div>
-        <div><dt>다녀온 도시</dt><dd>{cities}</dd></div>
+        <div><dt>인증한 도시</dt><dd>{stamps.length}</dd></div>
+        <div><dt>다녀온 시·도</dt><dd>{provinces}</dd></div>
       </dl>
     </Page>
-    <Page side="right" kicker="VISITED PLACES" title="스탬프 모음">
+    <Page side="right" kicker="VISITED CITIES" title="도시 스탬프">
       <ul className="stamp-grid">
         {stamps.map((s, i) => (
-          <li key={s.placeId} className="stamp" style={{ '--tilt': `${((i * 37) % 21) - 10}deg` } as React.CSSProperties}>
-            <span className="stamp-city">{s.destination}</span>
-            <strong>{s.place}</strong>
-            <small>{new Date(s.at).toLocaleDateString('ko-KR', { month: 'short', day: 'numeric' })}</small>
+          <li key={s.cityId} className="stamp" style={{ '--tilt': `${((i * 37) % 21) - 10}deg` } as React.CSSProperties}>
+            <span className="stamp-city">{s.province}</span>
+            <strong>{s.city}</strong>
+            <small>{new Date(s.issuedAt).toLocaleDateString('ko-KR', { month: 'short', day: 'numeric' })}</small>
           </li>
         ))}
         {Array.from({ length: empty }, (_, i) => <li key={`e${i}`} className="stamp empty" aria-hidden="true"/>)}
