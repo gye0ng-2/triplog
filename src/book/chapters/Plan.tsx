@@ -4,7 +4,7 @@ import Page from '../Page';
 import { tripService } from '../../services/tripService';
 import type { ChapterProps } from '../store';
 
-const styles = ['자연과 힐링', '감성 카페', '맛집 탐방', '문화와 예술', '액티비티', '느긋한 여행'];
+const styles = ['자연', '힐링', '감성 카페', '맛집 탐방', '문화와 예술', '액티비티', '느긋한 여행'];
 const companions = ['혼자서', '친구와 둘이', '연인과 함께', '가족과 함께', '친구들과 함께'];
 
 export default function Plan({ store, go }: ChapterProps) {

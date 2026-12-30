@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.local
 *.tsbuildinfo
+.env
+.vercel/
+시연영상*

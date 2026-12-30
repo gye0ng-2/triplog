@@ -5,7 +5,7 @@ import Page from '../Page';
 import type { ChapterProps } from '../store';
 
 const papers = ['#fbf3ef', '#e6efdf', '#f6e2e2', '#e3e6f3'];
-const stickers = ['🌼', '🌿', '🍊', '☕', '🌰', '✈️', '🌈', '✨'];
+const stickers = ['❤️', '⭐', '🐿️', '💩', '🥹', '✈️', '😊', '✨'];
 
 export default function Scrapbook({ store }: ChapterProps) {
   const { items, setItems, caption, setCaption, paper, setPaper } = store;
@@ -93,7 +93,7 @@ export default function Scrapbook({ store }: ChapterProps) {
             {p.sticker ? p.src : <><img draggable={false} src={p.src} alt="" crossOrigin="anonymous"/><span>a moment ♡</span></>}
           </div>
         ))}
-        <span className="collage-brand">triplog 🌰</span>
+    
       </div>
     </Page>
   </>;

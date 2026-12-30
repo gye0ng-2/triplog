@@ -32,7 +32,7 @@ export default function Chat({ store }: { store: Store }) {
           {busy && <p className="msg assistant typing" aria-label="다람쥐가 입력 중"><i/><i/><i/></p>}
         </div>
         <form className="chat-input" onSubmit={send}>
-          <input value={input} maxLength={300} placeholder="다람쥐에게 말 걸기…" aria-label="메시지" onChange={e => setInput(e.target.value)}/>
+          <input value={input} maxLength={300} placeholder="다람쥐에게 말 걸기… (개인정보는 적지 마세요)" aria-label="메시지" onChange={e => setInput(e.target.value)}/>
           <button className="px-btn" disabled={busy || !input.trim()} aria-label="보내기"><Send size={15}/></button>
         </form>
       </div>
